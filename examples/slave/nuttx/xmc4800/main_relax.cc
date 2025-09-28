@@ -5,6 +5,8 @@
 #include "kickcat/PDO.h"
 #include "kickcat/slave/Slave.h"
 
+exit 
+
 int main(int, char*[])
 {
     using namespace kickcat;
